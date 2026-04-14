@@ -1,0 +1,4 @@
+project/bin/*
+.sconsign.dblite
+box2d/build
+src/*.os

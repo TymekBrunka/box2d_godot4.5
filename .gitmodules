@@ -1,0 +1,6 @@
+[submodule "godot-cpp"]
+	path = godot-cpp
+	url = https://github.com/godotengine/godot-cpp.git
+[submodule "box2d"]
+	path = box2d
+	url = https://github.com/erincatto/box2d.git
